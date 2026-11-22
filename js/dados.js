@@ -43,6 +43,7 @@ const VIDEOS = [
   // ===== MODA & ACESSÓRIOS =====
   { nicho: 'moda', titulo: 'Blusa Hana',                  marca: 'Aori Form',  youtube: 'jTc_OP27FPU' },
   { nicho: 'moda', titulo: 'Óculos',                      marca: 'Zortele',    youtube: 'qTfGlN0M1bA' },
+  { nicho: 'moda', titulo: 'Regata canelada Mia',         marca: 'Aori Form',  youtube: '-nLkUXH01rI' },
 
   // ===== LIFESTYLE & BEM-ESTAR =====
   { nicho: 'lifestyle', titulo: 'Garrafa de água',        marca: 'Hilee',      youtube: 'a5x3c7Ui1GY' },
