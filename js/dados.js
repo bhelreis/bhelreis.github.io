@@ -36,8 +36,8 @@ const VIDEOS = [
 
   // ===== BELEZA & AUTOCUIDADO =====
   { nicho: 'beleza', titulo: 'Biografia Assinatura',      marca: 'Natura',     youtube: 'g99Sa2nNvuw' },
-  { nicho: 'beleza', titulo: 'Desodorante',               marca: 'Herbíssimo', youtube: 'XCKvz6t6vbM' },
   { nicho: 'beleza', titulo: 'Bond Repair+ Peptídeo',     marca: 'Dove',       youtube: 'Diu6ibpl98c' },
+  { nicho: 'beleza', titulo: 'Desodorante',               marca: 'Herbíssimo', youtube: 'XCKvz6t6vbM' },
   { nicho: 'beleza', titulo: 'Delineador Color Trend',    marca: 'Avon',       youtube: 'O7KKMoJJdh0' },
 
   // ===== MODA & ACESSÓRIOS =====
