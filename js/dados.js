@@ -39,7 +39,7 @@ const VIDEOS = [
   { nicho: 'beleza', titulo: 'Bond Repair+ Peptídeo',     marca: 'Dove',       youtube: 'Diu6ibpl98c' },
   { nicho: 'beleza', titulo: 'Desodorante',               marca: 'Herbíssimo', youtube: 'XCKvz6t6vbM' },
   { nicho: 'beleza', titulo: 'Delineador Color Trend',    marca: 'Avon',       youtube: 'O7KKMoJJdh0' },
-  { nicho: 'beleza', titulo: 'Beleza',                    marca: 'UGC',        youtube: 'g1ImiRezIJU' },
+  { nicho: 'beleza', titulo: 'Skincare',                  marca: 'Skence',     youtube: 'g1ImiRezIJU' },
 
   // ===== MODA & ACESSÓRIOS =====
   { nicho: 'moda', titulo: 'Blusa Hana',                  marca: 'Aori Form',  youtube: 'jTc_OP27FPU' },
