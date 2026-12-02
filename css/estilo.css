@@ -59,7 +59,7 @@ nav a:hover{color:var(--ink)}
 @keyframes correr{to{transform:translateX(-50%)}}
 
 /* números */
-.numeros{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid rgba(52,52,59,.15)}
+.numeros{display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid rgba(52,52,59,.15)}
 .numeros div{padding:46px 28px 40px;border-right:1px solid rgba(52,52,59,.15)}
 .numeros div:last-child{border-right:none}
 .numeros b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(42px,5vw,64px);line-height:1}
